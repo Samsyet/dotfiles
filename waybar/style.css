@@ -1,0 +1,126 @@
+/* ============================= */
+/*        GLOBAL SETTINGS        */
+/* ============================= */
+
+* {
+  font-family: Terminus, "Terminus Nerd Font";
+  font-size: 14px;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* ============================= */
+/*              BAR              */
+/* ============================= */
+
+window#waybar {
+  background: rgba(20, 18, 22, 0.55);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin: 8px 20px 0 20px;
+}
+
+/* ============================= */
+/*        COMMON MODULES         */
+/* ============================= */
+
+#battery,
+#network,
+#clock,
+#pulseaudio,
+#tray,
+#workspaces,
+#custom-applauncher,
+#custom-wifi,
+#custom-bluetooth,
+#custom-power {
+  background-color: rgba(39, 35, 43, 0.75);
+  margin: 6px;
+  padding: 5px 12px;
+
+  border-radius: 10px;
+  border: 1px solid rgba(172, 130, 233, 0.6);
+  box-shadow: 0 0 0 1px rgba(172, 130, 233, 0.35);
+
+  color: #d8cab8;
+  transition: 120ms;
+}
+
+/* ============================= */
+/*            HOVER              */
+/* ============================= */
+
+#battery:hover,
+#network:hover,
+#clock:hover,
+#pulseaudio:hover,
+#custom-applauncher:hover,
+#custom-power:hover {
+  background-color: rgba(172, 130, 233, 0.85);
+  color: #141216;
+}
+
+/* ============================= */
+/*          workspaces           */
+/* ============================= */
+
+#workspaces {
+  background-color: rgba(39, 35, 43, 0.75);
+  border-radius: 10px;
+}
+
+#workspaces button {
+  all: unset;
+  padding: 2px 8px;
+  margin: 0 4px;
+  border-radius: 8px;
+  color: #d8cab8;
+  font-weight: bold;
+  transition: 120ms;
+}
+
+#workspaces button:hover {
+  background-color: rgba(172, 130, 233, 0.4);
+	color: #ac82e9;
+}
+
+#workspaces button.focused {
+  background-color: #ac82e9;
+  color: #141216;
+  box-shadow: 0 0 0 2px #141216 inset;
+}
+
+/* ============================= */
+/*           TRAY MENU           */
+/* ============================= */
+
+#tray menu {
+  background-color: #141216;
+  color: #d8cab8;
+  padding: 4px;
+  border-radius: 10px;
+}
+
+#tray menu menuitem {
+  background-color: rgba(39, 35, 43, 0.75);
+  margin: 3px;
+  border-radius: 6px;
+}
+
+#tray menu menuitem:hover {
+  background-color: rgba(172, 130, 233, 0.4);
+  color: #ac82e9;
+  font-weight: bold;
+}
+
+/* ============================= */
+/*         BATTERY STATES        */
+/* ============================= */
+
+#battery.warning,
+#battery.critical,
+#battery.urgent {
+  background-color: #fc4649;
+  color: #141216;
+}

@@ -1,0 +1,104 @@
+{
+  "layer": "top",
+  "position": "top",
+  "spacing": 0,
+  "margin-top": 12,
+  "margin-left": 250,
+  "margin-right": 250,
+  "spacing": 8, 
+
+  "modules-left": [
+    "sway/workspaces"
+  ],
+
+  "modules-center": [
+    "custom/applauncher"
+  ],
+
+  "modules-right": [
+    "custom/wifi",
+    "custom/bluetooth",
+    "network",
+    "pulseaudio",
+    "tray",
+    "battery",
+    "clock",
+    "custom/power"
+  ],
+
+"sway/workspaces": {
+  "disable-scroll": true,
+  "format": "{icon}",
+  "tooltip": false
+},
+
+  "custom/applauncher": {
+    "format": "〇",
+    "on-click": "pgrep wofi >/dev/null 2>&1 && killall wofi || wofi --show drun --location=top -y 15",
+    "tooltip": false
+  },
+
+  "tray": {
+    "spacing": 10,
+    "tooltip": false
+  },
+
+  
+  "clock": {
+    "timezone": "Asia/Kolkata",
+    "format": "󰅐 {:%H:%M %p}",
+    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+    "tooltip": true
+  },
+
+
+  "network": {
+    "format-wifi": " {bandwidthDownBits}",
+    "format-ethernet": "󰈀 {bandwidthDownBits}",
+    "format-disconnected": "󰤮 No Network",
+    "interval": 5,
+    "tooltip": false
+  },
+
+  "pulseaudio": {
+    "scroll-step": 5,
+    "max-volume": 150,
+    "format": "{icon} {volume}%",
+    "format-icons": ["", "", ""],
+    "format-muted": "",
+    "on-click": "pavucontrol",
+    "tooltip": false
+  },
+
+  "battery": {
+    "bat": "BAT0",
+    "adapter": "ADP0",
+    "interval": 30,
+    "states": {
+      "warning": 30,
+      "critical": 15
+    },
+    "format": "{icon} {capacity}%",
+    "format-charging": "󰂄 {capacity}%",
+    "format-full": "󱈑 {capacity}%",
+    "format-icons": ["󱊡", "󱊢", "󱊣"]
+  },
+
+  "custom/wifi": {
+    "format": "󰤨",
+    "on-click": "nm-connection-editor",
+    "tooltip": false
+  },
+
+  "custom/bluetooth": {
+    "format": "󰂯",
+    "on-click": "blueman-manager",
+    "tooltip": false
+  },
+
+  "custom/power": {
+    "format": "",
+    "on-click": "~/.config/waybar/powermenu.sh",
+    "tooltip": false
+  }
+}

@@ -1,0 +1,88 @@
+* {
+    font: "JetBrainsMono Nerd Font 12";
+
+    bg:         #070a10ee;
+    panel:      #0b0f18ee;
+    panel2:     #0f1622ee;
+
+    fg:         #e6f1ff;
+    muted:      #9fb4d6;
+
+    magenta:    #ff00ff;
+    cyan:       #00e5ff;
+
+    border:     #ff00ff80;
+    border2:    #00e5ff55;
+}
+
+window {
+    width: 580px;
+    border: 2px;
+    border-color: @border;
+    background-color: @bg;
+    border-radius: 18px;
+}
+
+mainbox {
+    padding: 14px;
+    background-color: transparent;
+}
+
+inputbar {
+    padding: 12px;
+    border: 2px;
+    border-color: @border2;
+    border-radius: 14px;
+    background-color: @panel2;
+}
+
+prompt {
+    text-color: @cyan;
+}
+
+entry {
+    text-color: @fg;
+    placeholder: "Search…";
+    placeholder-color: @muted;
+}
+
+listview {
+    lines: 9;
+    spacing: 8px;
+    padding: 12px 0px;
+    background-color: transparent;
+}
+
+element {
+    padding: 10px;
+    border-radius: 14px;
+    background-color: transparent;
+}
+
+element selected {
+    background-color: @panel;
+    border: 2px;
+    border-color: @magenta;
+}
+
+element-icon {
+    size: 28px;
+    margin: 0px 12px 0px 0px;
+}
+
+element-text {
+    text-color: @fg;
+}
+
+element-text selected {
+    text-color: @cyan;
+}
+
+message {
+    padding: 10px;
+    background-color: transparent;
+}
+
+textbox {
+    text-color: @muted;
+}

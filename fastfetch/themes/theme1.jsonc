@@ -1,0 +1,11 @@
+{
+  "logo": {
+    "type": "file",
+    "paths": [
+      "~/.config/fastfetch/images/image1.png"
+    ]
+  },
+  "modules": [
+    "title","os","kernel","uptime","packages","shell","wm","cpu","memory","disk"
+  ]
+}
